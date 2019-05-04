@@ -1,4 +1,4 @@
-# Taken from "color /?" in Command Prompt. Use this syntax when utilizing the color changer.
+### Taken from "color /?" in Command Prompt. Use this syntax when utilizing the color changer.
 
 Color attributes are specified by TWO hex digits -- the first
 corresponds to the background; the second the foreground.  Each digit
