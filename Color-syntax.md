@@ -12,7 +12,7 @@ can be any of the following values:
     6 = Yellow      E = Light Yellow
     7 = White       F = Bright White
 
-If no argument is given, this command restores the color to what it was
+> If no argument is given, this command restores the color to what it was
 when CMD.EXE started.  This value either comes from the current console
 window, the /T command line switch or from the DefaultColor registry
 value.
